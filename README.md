@@ -1,38 +1,17 @@
 # Ultratab
 
-Ultratab is a Chrome extension that saves local web addresses and opens them as normal Chrome tabs. The app keeps running on this computer. The tab is a real Chrome tab, so it minimizes with Chrome.
+Ultratab is a Windows desktop app that groups real windows already running on the computer, including Chrome, and shows them as tabs. Clicking a tab shows that real app window. The apps keep running.
 
-This version does not launch programs, open remote sites, or put a native window inside Chrome.
+The Windows app lives in [`desktop/`](desktop/README.md). Build and run instructions are there.
 
-## Load it unpacked
+This is a window group. Ultratab does not draw Notepad or Chrome inside a browser tab or inside the Ultratab window. Chrome stays a whole window and keeps its own tabs. Dialogs and other extra windows can stay outside the group.
 
-1. Open Chrome and go to `chrome://extensions`.
-2. Turn on **Developer mode**.
-3. Click **Load unpacked**.
-4. Choose this `ultratab` folder (the folder that contains `manifest.json`).
-5. Pin Ultratab from the puzzle-piece menu if you want it on the toolbar.
+## Earlier Chrome extension
 
-## Add a local address
+The files in the repository root are an earlier Chrome extension. It saved local web addresses and opened them as Chrome tabs. That extension is not the Windows app, and the Windows build does not use it.
 
-1. Start the local web app on this computer, for example a server at `http://localhost:3000`.
-2. Click the Ultratab toolbar button.
-3. Enter a **name** and an **address**.
-4. Click **Add**.
-
-Accepted addresses:
-
-- `http` or `https`
-- Host `localhost`, `127.0.0.1`, or `::1`
-- An optional port and path, such as `http://localhost:5173/app` or `http://[::1]:8080/`
-
-If you leave off the scheme, Ultratab treats the address as `http`. Other hosts are rejected with a message. `file://` paths, program files, and remote sites are not accepted.
-
-## Open or remove an app
-
-In the popup, **Open** opens that address as a normal Chrome tab. **Remove** deletes it from the saved list. The list is stored in Chrome on this computer with `chrome.storage`.
+The extension files are kept so they do not block the desktop app. They are unused unless you load them yourself in Chrome.
 
 ## Limits
 
-- The local server must already be running. Ultratab does not start it.
-- Only loopback web addresses are allowed.
-- Native `.exe` or `.app` windows are out of scope.
+See [`desktop/README.md`](desktop/README.md) for build steps and the window-group limits, including dialogs that stay outside the tabs.
