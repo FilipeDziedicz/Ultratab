@@ -1,0 +1,10 @@
+{
+  "name": "ultratab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension that saves local web addresses and opens them as tabs.",
+  "scripts": {
+    "test": "node --test test/url.test.js"
+  }
+}

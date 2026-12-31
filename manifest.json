@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Ultratab",
+  "version": "1.0.0",
+  "description": "Save local web addresses and open them as normal Chrome tabs.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Ultratab",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["storage"]
+}

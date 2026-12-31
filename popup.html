@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ultratab</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Ultratab</h1>
+      <p class="lede">Save a local web address and open it as a normal Chrome tab. The app keeps running on this computer.</p>
+    </header>
+
+    <form id="add-form" novalidate>
+      <label>
+        Name
+        <input id="name" name="name" type="text" maxlength="80" autocomplete="off" placeholder="My local app" />
+      </label>
+      <label>
+        Address
+        <input
+          id="address"
+          name="address"
+          type="text"
+          maxlength="2048"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="http://localhost:3000"
+        />
+      </label>
+      <p class="hint">http or https on localhost, 127.0.0.1, or ::1. A port and path are allowed.</p>
+      <p id="error" class="error" role="alert" hidden></p>
+      <button type="submit">Add</button>
+    </form>
+
+    <section aria-labelledby="saved-heading">
+      <h2 id="saved-heading">Saved apps</h2>
+      <p id="empty" class="empty">No saved apps yet. Add a local address above.</p>
+      <ul id="app-list"></ul>
+    </section>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
